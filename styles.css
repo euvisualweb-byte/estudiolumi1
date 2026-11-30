@@ -29,6 +29,35 @@ body {
     overflow-x: hidden;
 }
 
+/* SEO / ACCESIBILIDAD */
+/* Texto solo para Google y lectores de pantalla (no se ve en pantalla) */
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+/* Títulos que se muestran como logo: el h2/h1 no altera el diseño */
+.heading-logo {
+    display: inline;
+    font-size: inherit;
+    font-weight: inherit;
+    line-height: inherit;
+    margin: 0;
+}
+
+/* Logos con width/height en el HTML (evita saltos de diseño): mantener proporción */
+.heading-logo img,
+.nav-links img {
+    height: auto;
+}
+
 /* NAVBAR MINIMALISTA */
 .navbar {
     position: fixed;
@@ -498,6 +527,7 @@ p {
 }
 
 .footer-contacts {
+    font-style: normal;
     display: flex;
     flex-wrap: wrap;
     justify-content: center;

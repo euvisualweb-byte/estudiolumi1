@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://estudiolumi.com.ar/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <image:image><image:loc>https://estudiolumi.com.ar/img/1maintower.jfif</image:loc></image:image>
+    <image:image><image:loc>https://estudiolumi.com.ar/img/chacarita1.webp</image:loc></image:image>
+    <image:image><image:loc>https://estudiolumi.com.ar/img/campus1.webp</image:loc></image:image>
+    <image:image><image:loc>https://estudiolumi.com.ar/img/1casaslaguna.webp</image:loc></image:image>
+    <image:image><image:loc>https://estudiolumi.com.ar/img/1floo.jfif</image:loc></image:image>
+    <image:image><image:loc>https://estudiolumi.com.ar/img/1prana.jfif</image:loc></image:image>
+    <image:image><image:loc>https://estudiolumi.com.ar/img/sanisidro1.webp</image:loc></image:image>
+    <image:image><image:loc>https://estudiolumi.com.ar/img/vobligado1.webp</image:loc></image:image>
+    <image:image><image:loc>https://estudiolumi.com.ar/img/maipu1.webp</image:loc></image:image>
+    <image:image><image:loc>https://estudiolumi.com.ar/img/lebreton1.jfif</image:loc></image:image>
+    <image:image><image:loc>https://estudiolumi.com.ar/img/2222b.webp</image:loc></image:image>
+    <image:image><image:loc>https://estudiolumi.com.ar/img/larralde2.jfif</image:loc></image:image>
+    <image:image><image:loc>https://estudiolumi.com.ar/img/olivosbay1.webp</image:loc></image:image>
+    <image:image><image:loc>https://estudiolumi.com.ar/img/congreso1.jfif</image:loc></image:image>
+    <image:image><image:loc>https://estudiolumi.com.ar/img/el2.png</image:loc></image:image>
+    <image:image><image:loc>https://estudiolumi.com.ar/img/el1.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://estudiolumi.com.ar/nidu.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <image:image><image:loc>https://estudiolumi.com.ar/img/1nidu1.jfif</image:loc></image:image>
+    <image:image><image:loc>https://estudiolumi.com.ar/img/el2.png</image:loc></image:image>
+  </url>
+</urlset>

@@ -26,7 +26,8 @@ document.addEventListener('DOMContentLoaded', () => {
     const dotsContainer = document.getElementById('carouselDots');
     
     if (slides.length && prevBtn && nextBtn && dotsContainer) {
-    let currentIndex = 0;
+    // Arranca en el slide que tenga la clase "active" en el HTML (o el primero)
+    let currentIndex = Math.max(0, Array.from(slides).findIndex(s => s.classList.contains('active')));
     const totalSlides = slides.length;
     let slideInterval;
 
@@ -34,7 +35,9 @@ document.addEventListener('DOMContentLoaded', () => {
     slides.forEach((_, index) => {
         const dot = document.createElement('div');
         dot.classList.add('dot');
-        if (index === 0) dot.classList.add('active');
+        dot.setAttribute('role', 'button');
+        dot.setAttribute('aria-label', 'Ir al proyecto ' + (index + 1));
+        if (index === currentIndex) dot.classList.add('active');
         dot.addEventListener('click', () => {
             goToSlide(index);
             resetInterval();
@@ -87,10 +90,10 @@ document.addEventListener('DOMContentLoaded', () => {
     function resetInterval() {
         clearInterval(slideInterval);
         startInterval();
-    } // fin carrusel (solo en páginas que lo tienen)
     }
 
     startInterval();
+    } // fin carrusel (solo en páginas que lo tienen)
 
     // Intersection Observer for scroll reveal animations
     const observerOptions = {
